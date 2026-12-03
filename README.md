@@ -55,7 +55,3 @@ Evaluating inertia across $k = 1 \dots 8$ (`12,040` down to `3,936`) shows a smo
 
 ## Tech Stack
 * **Python** (`pandas`, `numpy`, `scikit-learn`, `scipy`, `matplotlib`)
-  
-* ![Elbow Curve for K-Means](Elbow%20Curve%20for%20K-Means%20(k%20=%201%20to%208).png)
-  
-*![Ward Hierarchical Clustering Dendrogram](Ward%20Hierarchical%20Clustering%20Dendrogram%20(40%20Sampled%20TV%20Shows).png)
