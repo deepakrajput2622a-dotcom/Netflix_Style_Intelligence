@@ -32,11 +32,14 @@ Evaluating inertia across $k = 1 \dots 8$ (`12,040` down to `3,936`) shows a smo
 | **2** | Long-Running Multi-Season Series | 160 | 6.3 | 2010.4 | 2.1 | 2.2 | 1.1 | 8.8% |
 | **3** | International Co-Productions | 66 | 2.0 | 2013.9 | 1.2 | 2.0 | 3.5 | 51.5% |
 
+* ![Elbow Curve for K-Means](Elbow%20Curve%20for%20K-Means%20(k%20=%201%20to%208).png)
+
 ### 3. Hierarchical Clustering & Method Agreement
 * **Sample Dendrogram (40 shows):** Ward linkage produces a final merge height of **`9.38`** and sample cluster sizes of `[19, 11, 5, 5]`.
 * **Full Catalogue Comparison:** Ward agglomerative clustering yields group sizes of `[1,167, 1,009, 167, 65]`.
   * **Strong Agreement:** `65` of the `66` shows in K-Means **Group 3 (International Co-Productions)** align directly with Ward Group 3.
   * **Fuzzy Boundary:** `454` shows from K-Means **Group 0** shift into Ward Group 1, showing a softer boundary between mainstream teen/adult titles and general family programming.
+  * *![Ward Hierarchical Clustering Dendrogram](Ward%20Hierarchical%20Clustering%20Dendrogram%20(40%20Sampled%20TV%20Shows).png)
 
 ### 4. Feature Sensitivity & Catalogue Recommendation
 * **Impact of `n_countries`:** Removing `n_countries` shifts K-Means group sizes from `[1,586, 596, 160, 66]` to `[1,594, 593, 162, 59]`, confirming that country count isolates multi-country co-productions.
